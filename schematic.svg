@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 369" width="560" height="369" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="560" height="369" fill="#ffffff"/>
+<path d="M160 50L170 50" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 70L170 70" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 90L170 90" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 110L170 110" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 130L170 130" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 150L170 150" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 170L170 170" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 190L170 190" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M380 60L390 60" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M380 120L390 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 120L460 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 20L370 20L370 230L180 230Z" fill="#e6f0f4" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 50L170 50" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 70L170 70" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 90L170 90" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 110L170 110" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 130L170 130" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 150L170 150" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 170L170 170" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180 190L170 190" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 60L380 60" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 120L380 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 230L270 240" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="275" y="121.4" font-size="15" font-weight="600" text-anchor="middle" fill="#1d1d1f">Arduino</text>
+<text x="275" y="139.4" font-size="15" font-weight="600" text-anchor="middle" fill="#1d1d1f">Uno</text>
+<text x="185" y="53.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D2</text>
+<text x="185" y="73.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D3</text>
+<text x="185" y="93.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D4</text>
+<text x="185" y="113.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D5</text>
+<text x="185" y="133.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D6</text>
+<text x="185" y="153.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D7</text>
+<text x="185" y="173.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D8</text>
+<text x="185" y="193.6" font-size="10" font-weight="400" text-anchor="start" fill="#1d1d1f">D9</text>
+<text x="365" y="63.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">D11</text>
+<text x="365" y="123.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">D12</text>
+<text x="270" y="223.6" font-size="10" font-weight="400" text-anchor="middle" fill="#1d1d1f">GND</text>
+<path d="M20 30L150 30L150 210L20 210Z" fill="#f4f2ec" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 50L160 50" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 70L160 70" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 90L160 90" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 110L160 110" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 130L160 130" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 150L160 150" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 170L160 170" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150 190L160 190" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78.3" y="116.82" font-size="12" font-weight="600" text-anchor="middle" fill="#1d1d1f">KP1</text>
+<text x="78.3" y="131.82" font-size="12" font-weight="400" text-anchor="middle" fill="#5b5b62">Keypad 4 × 4</text>
+<text x="145" y="53.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">C4</text>
+<text x="145" y="73.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">C3</text>
+<text x="145" y="93.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">C2</text>
+<text x="145" y="113.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">C1</text>
+<text x="145" y="133.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">R4</text>
+<text x="145" y="153.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">R3</text>
+<text x="145" y="173.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">R2</text>
+<text x="145" y="193.6" font-size="10" font-weight="400" text-anchor="end" fill="#1d1d1f">R1</text>
+<path d="M390 60L403 60" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 60L450 60" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M403 52.5L437 52.5L437 67.5L403 67.5Z" fill="#f4f2ec" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="391.58" y="46.87" font-size="12" font-weight="600" text-anchor="start" fill="#1d1d1f">R2</text>
+<text x="412.66" y="46.87" font-size="12" font-weight="400" text-anchor="start" fill="#5b5b62">220 Ω</text>
+<path d="M390 120L403 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M437 120L450 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M403 112.5L437 112.5L437 127.5L403 127.5Z" fill="#f4f2ec" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="392.9" y="106.87" font-size="12" font-weight="600" text-anchor="start" fill="#1d1d1f">R1</text>
+<text x="411.34" y="106.87" font-size="12" font-weight="400" text-anchor="start" fill="#5b5b62">220 Ω</text>
+<path d="M460 120L481 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M498 120L520 120" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M481 110L481 130L498 120Z" fill="#3aa861" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M498 110L498 130" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M489 108L497.5 99.5" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M496.33 104.56L497.5 99.5L492.44 100.67" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M499 108L507.5 99.5" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M506.33 104.56L507.5 99.5L502.44 100.67" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="464.52" y="94.87" font-size="12" font-weight="600" text-anchor="start" fill="#1d1d1f">D1</text>
+<text x="482.96" y="94.87" font-size="12" font-weight="400" text-anchor="start" fill="#5b5b62">green</text>
+<path d="M30 330L51 330" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 330L90 330" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51 320L51 340L68 330Z" fill="#e5484d" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M68 320L68 340" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59 318L67.5 309.5" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66.33 314.56L67.5 309.5L62.44 310.67" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69 318L77.5 309.5" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76.33 314.56L77.5 309.5L72.44 310.67" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40.16" y="304.87" font-size="12" font-weight="600" text-anchor="start" fill="#1d1d1f">D2</text>
+<text x="61.24" y="304.87" font-size="12" font-weight="400" text-anchor="start" fill="#5b5b62">red</text>
+<path d="M270 240L270 240L270 250" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M260 250L280 250" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M263.8 254L276.2 254" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M267.5 258L272.5 258" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="450" cy="60" r="2.5" fill="#ffffff" stroke="#1d1d1f" stroke-width="1.6"/>
+<path d="M520 120L530 120L530 130" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M520 130L540 130" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M523.8 134L536.2 134" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M527.5 138L532.5 138" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="30" cy="330" r="2.5" fill="#ffffff" stroke="#1d1d1f" stroke-width="1.6"/>
+<path d="M90 330L100 330L100 340" fill="none" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 340L110 340" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M93.8 344L106.2 344" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M97.5 348L102.5 348" fill="none" stroke="#1d1d1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
