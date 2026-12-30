@@ -40,7 +40,7 @@ A circuit made with [Protobench](https://github.com/3dneweraai/protobench), whic
 |  | leg 2 | hole e3 | D1 + |
 | **D1** Green LED, 5 mm | + (long leg) | hole c3 | R1 leg 2 |
 |  | − (short leg) | hole c4 | GND |
-| **R2** Resistor 220 Ω | leg 1 | hole f6 | pin D11 |
+| **R2** Resistor 220 Ω | leg 1 | hole h6 | pin D11 |
 |  | leg 2 | hole e6 | nothing |
 | **D2** Red LED, 5 mm | + (long leg) | hole e8 | nothing |
 |  | − (short leg) | hole e7 | GND |

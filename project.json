@@ -30,7 +30,7 @@
       "kind": "resistor",
       "ohms": 220.0,
       "legs": [
-        "f6",
+        "h6",
         "e6"
       ]
     },
