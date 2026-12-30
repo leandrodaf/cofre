@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "name": "Cofre",
+  "license": "CERN-OHL-P-2.0",
+  "author": "3D New Era AI",
+  "firmware": "safe.hex",
+  "source": "safe.c",
+  "repository": "leandrodaf/cofre",
+  "parts": [
+    {
+      "id": "R1",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f3",
+        "e3"
+      ]
+    },
+    {
+      "id": "D1",
+      "kind": "led",
+      "color": "green",
+      "legs": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "id": "R2",
+      "kind": "resistor",
+      "ohms": 220.0,
+      "legs": [
+        "f6",
+        "e6"
+      ]
+    },
+    {
+      "id": "D2",
+      "kind": "led",
+      "color": "red",
+      "legs": [
+        "c6",
+        "c7"
+      ]
+    },
+    {
+      "id": "KP1",
+      "kind": "keypad",
+      "legs": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "id": "U1",
+      "kind": "dht22",
+      "celsius": 24.0,
+      "humidity": 50.0,
+      "legs": [
+        "h26",
+        "h27",
+        "h28",
+        "h29"
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "from": "D12",
+      "to": "j3",
+      "color": "#3aa861"
+    },
+    {
+      "from": "a4",
+      "to": "B-4",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D11",
+      "to": "j6",
+      "color": "#d83a34"
+    },
+    {
+      "from": "a7",
+      "to": "B-7",
+      "color": "#2b2d31"
+    },
+    {
+      "from": "D9",
+      "to": "e14",
+      "color": "#6b3f22"
+    },
+    {
+      "from": "D8",
+      "to": "e15",
+      "color": "#d83a34"
+    },
+    {
+      "from": "D7",
+      "to": "e16",
+      "color": "#e8752f"
+    },
+    {
+      "from": "D6",
+      "to": "e17",
+      "color": "#e0a526"
+    },
+    {
+      "from": "D5",
+      "to": "e18",
+      "color": "#3aa861"
+    },
+    {
+      "from": "D4",
+      "to": "e19",
+      "color": "#3f7fd9"
+    },
+    {
+      "from": "D3",
+      "to": "e20",
+      "color": "#b45bd0"
+    },
+    {
+      "from": "D2",
+      "to": "e21",
+      "color": "#8a8d93"
+    },
+    {
+      "from": "GND",
+      "to": "B-1",
+      "color": "#2b2d31"
+    }
+  ]
+}
